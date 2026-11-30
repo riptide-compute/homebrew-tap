@@ -35,7 +35,9 @@ class Raya < Formula
   def install
     odie "unexpected Raya zip layout: no bin/raya at the top folder" unless File.executable?("bin/raya")
     libexec.install Dir["*"]
-    bin.install_symlink libexec/"bin/raya"
+    # a tiny exec wrapper, not a symlink: the pre-branding bin/raya shell launcher resolves its SDK from a relative
+    # symlink wrongly (found 2026-11-30), and a wrapper works for the native launcher too
+    bin.write_exec_script libexec/"bin/raya"
   end
 
   test do
