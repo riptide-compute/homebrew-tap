@@ -19,12 +19,12 @@ class Riptorch < Formula
     on_arm do
       url "https://files.pythonhosted.org/packages/py3/r/riptorch/riptorch-0.4.0-py3-none-macosx_14_0_arm64.whl",
           using: :nounzip
-      sha256 "47221a6a7e355cc21d22a80fcba81d2c057dff17f875c191c59147a0bc3b9100"
+      sha256 "c4199af736904d0cb32200a409b94873b9b1dab4ee371ae946d0ab75b060c3d2"
     end
     on_intel do
       url "https://files.pythonhosted.org/packages/py3/r/riptorch/riptorch-0.4.0-py3-none-macosx_11_0_x86_64.whl",
           using: :nounzip
-      sha256 "7f7d9fd721f0c554f4157da888c9620c6da1b061a6f6cd6ec96f74416b71f98e"
+      sha256 "40c0c59715dceaa375375c0c311972b4c0e6b14c6749c54b19e27dfa0f419daf"
     end
   end
 
