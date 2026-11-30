@@ -29,7 +29,11 @@ class Raya < Formula
     end
   end
 
+  # The zip has exactly one top folder (raya-sdk/ from 0.4.0; dart-sdk/ before) and Homebrew unpacks into it, so the
+  # current directory is the SDK root whatever that folder is called. The whole tree goes to libexec; only `raya` is
+  # exposed (bin/raya is the one entry point; rayavm, rayaaotruntime, utils/ and snapshots/ stay private in libexec).
   def install
+    odie "unexpected Raya zip layout: no bin/raya at the top folder" unless File.executable?("bin/raya")
     libexec.install Dir["*"]
     bin.install_symlink libexec/"bin/raya"
   end
