@@ -10,22 +10,22 @@ class Raya < Formula
   on_macos do
     on_arm do
       url "https://github.com/riptide-compute/raya/releases/download/v0.4.0/raya-0.4.0-macos-arm64.zip"
-      sha256 "375a074cea5f8eb919959d510015656072ab4cf7ab126f3d4e738e54953c8799"
+      sha256 "022aa993711e99ccd89fae5b9a99d34db4fc79e122b8877bd30dc66c1cecb92c"
     end
     on_intel do
       url "https://github.com/riptide-compute/raya/releases/download/v0.4.0/raya-0.4.0-macos-x64.zip"
-      sha256 "adc2aa0a67fc78a23c250fef11ffb1c7098c2450428f8a3ada58485d3c14cc48"
+      sha256 "7baa3f144077c93ec71fc0ff7cabccea5b77cdd02608319085d3151bdc768469"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/riptide-compute/raya/releases/download/v0.4.0/raya-0.4.0-linux-x64.zip"
-      sha256 "df5ed5067001e81718ac9005888cfe1697d13786339af2431379239d4b55ed83"
+      sha256 "57f8e6729b92be2d6bde5007a93334e02222fccee9b4dfc875019fe0d47c299e"
     end
     on_arm do
       url "https://github.com/riptide-compute/raya/releases/download/v0.4.0/raya-0.4.0-linux-arm64.zip"
-      sha256 "9e6542bbc8a70ccfebf41a5bafd9ec1c3dcbffe0deb878cd4b94e6b4d6d029c8"
+      sha256 "7004756fc9b621114fa763cad89f960220cb1864720690240b64ef7144f28807"
     end
   end
 
