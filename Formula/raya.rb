@@ -4,28 +4,28 @@
 class Raya < Formula
   desc "Programming language from Riptide: exact maths, SIMD and the CPU's matrix unit"
   homepage "https://riptidecompute.com/raya"
-  version "0.4.0"
+  version "0.4.1"
   license "BSD-3-Clause"
 
   on_macos do
     on_arm do
-      url "https://github.com/riptide-compute/raya/releases/download/v0.4.0/raya-0.4.0-macos-arm64.zip"
-      sha256 "ce1e548004977af13dda75524d8484f2fb13d7ef11fdc199cdd22f464c11bb56"
+      url "https://github.com/riptide-compute/raya/releases/download/v0.4.1/raya-0.4.1-macos-arm64.zip"
+      sha256 "f948ee576ae5a36ce0ee7b6ec7a15898b32495de29ad141d2bdd8591efcf6adf"
     end
     on_intel do
-      url "https://github.com/riptide-compute/raya/releases/download/v0.4.0/raya-0.4.0-macos-x64.zip"
-      sha256 "859f3b101953c72b9651d3fdc35d21a8f7ca4c2d2e1cf7fbc2db2cb78fb1c428"
+      url "https://github.com/riptide-compute/raya/releases/download/v0.4.1/raya-0.4.1-macos-x64.zip"
+      sha256 "19f2c5820458ea2f83bc77223d948f09933dd5c36a06f8633da4b26f1872a750"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/riptide-compute/raya/releases/download/v0.4.0/raya-0.4.0-linux-x64.zip"
-      sha256 "95c789bf15fddefb35f2ace0d8b17f90e50c75710bb3b3118d11cdc7a00b9af4"
+      url "https://github.com/riptide-compute/raya/releases/download/v0.4.1/raya-0.4.1-linux-x64.zip"
+      sha256 "c232037c5025bd85b5cf6e54bbca02d8a0ef545946f1a6af325748d5338e05f3"
     end
     on_arm do
-      url "https://github.com/riptide-compute/raya/releases/download/v0.4.0/raya-0.4.0-linux-arm64.zip"
-      sha256 "eddcb72f35a99ef0f8a1a2d24b3c3f07997e4e37680022a06bf04074ba86b42f"
+      url "https://github.com/riptide-compute/raya/releases/download/v0.4.1/raya-0.4.1-linux-arm64.zip"
+      sha256 "163cdae91940cb6d6fdaf99a19b5f9c7909274f954cc6f9883e13485797ea523"
     end
   end
 
