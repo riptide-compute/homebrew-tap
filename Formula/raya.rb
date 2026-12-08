@@ -1,6 +1,6 @@
 # Raya, the programming language from Riptide: https://riptidecompute.com/raya
 #   brew install riptide-compute/tap/raya
-# Updated for each release from the GitHub release's SHA256SUMS.
+# Updated for each release from the SHA256SUMS next to the downloads.
 class Raya < Formula
   desc "Programming language from Riptide: exact maths, SIMD and the CPU's matrix unit"
   homepage "https://riptidecompute.com/raya"
@@ -9,22 +9,22 @@ class Raya < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/riptide-compute/raya/releases/download/v0.4.1/raya-0.4.1-macos-arm64.zip"
+      url "https://riptidecompute.com/downloads/0.4.1/raya-0.4.1-macos-arm64.zip"
       sha256 "f948ee576ae5a36ce0ee7b6ec7a15898b32495de29ad141d2bdd8591efcf6adf"
     end
     on_intel do
-      url "https://github.com/riptide-compute/raya/releases/download/v0.4.1/raya-0.4.1-macos-x64.zip"
+      url "https://riptidecompute.com/downloads/0.4.1/raya-0.4.1-macos-x64.zip"
       sha256 "19f2c5820458ea2f83bc77223d948f09933dd5c36a06f8633da4b26f1872a750"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/riptide-compute/raya/releases/download/v0.4.1/raya-0.4.1-linux-x64.zip"
+      url "https://riptidecompute.com/downloads/0.4.1/raya-0.4.1-linux-x64.zip"
       sha256 "c232037c5025bd85b5cf6e54bbca02d8a0ef545946f1a6af325748d5338e05f3"
     end
     on_arm do
-      url "https://github.com/riptide-compute/raya/releases/download/v0.4.1/raya-0.4.1-linux-arm64.zip"
+      url "https://riptidecompute.com/downloads/0.4.1/raya-0.4.1-linux-arm64.zip"
       sha256 "163cdae91940cb6d6fdaf99a19b5f9c7909274f954cc6f9883e13485797ea523"
     end
   end
