@@ -30,14 +30,15 @@ class Raya < Formula
   end
 
   # The zip has exactly one top folder (raya-sdk/ from 0.4.0; dart-sdk/ before) and Homebrew unpacks into it, so the
-  # current directory is the SDK root whatever that folder is called. The whole tree goes to libexec; only `raya` is
-  # exposed (bin/raya is the one entry point; rayavm, rayaaotruntime, utils/ and snapshots/ stay private in libexec).
+  # current directory is the SDK root whatever that folder is called. The whole tree goes to prefix/sdk (not libexec: Homebrew rewrites the
+  # install name of libraya_runtime.dylib to its keg path, and that path has to be short enough for the dylib's header);
+  # only `raya` is exposed (bin/raya is the one entry point; rayavm, rayaaotruntime, utils/ and snapshots/ stay private).
   def install
     odie "unexpected Raya zip layout: no bin/raya at the top folder" unless File.executable?("bin/raya")
-    libexec.install Dir["*"]
+    (prefix/"sdk").install Dir["*"]
     # a tiny exec wrapper, not a symlink: the pre-branding bin/raya shell launcher resolves its SDK from a relative
     # symlink wrongly (found 2026-11-30), and a wrapper works for the native launcher too
-    bin.write_exec_script libexec/"bin/raya"
+    bin.write_exec_script prefix/"sdk/bin/raya"
   end
 
   test do
