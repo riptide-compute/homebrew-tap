@@ -10,6 +10,8 @@ class Riptorch < Formula
   version "0.4.4"
   license :cannot_represent # free to use, no redistribution (see the wheel's LICENSE)
 
+  deprecate! date: "2026-12-09", because: "is now available by licence or invitation: https://riptidecompute.com/access"
+
   depends_on :macos # Linux: pip install riptorch
   depends_on "python@3.15"
 

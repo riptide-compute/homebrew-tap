@@ -7,6 +7,8 @@ class Raya < Formula
   version "0.4.4"
   license "BSD-3-Clause"
 
+  deprecate! date: "2026-12-09", because: "is now available by licence or invitation: https://riptidecompute.com/access"
+
   on_macos do
     on_arm do
       url "https://riptidecompute.com/downloads/0.4.4/raya-0.4.4-macos-arm64.zip"

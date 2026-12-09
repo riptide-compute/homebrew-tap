@@ -1,5 +1,7 @@
 # Riptide's Homebrew tap
 
+> **Deprecated (9 December 2026).** Raya, Riptorch and the Riptide SDK are now available by licence or invitation: https://riptidecompute.com/access. Versions already installed keep working; this repository gets no new versions.
+
 ```sh
 brew install riptide-compute/tap/raya
 ```
