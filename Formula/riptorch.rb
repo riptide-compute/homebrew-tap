@@ -7,7 +7,7 @@
 class Riptorch < Formula
   desc "PyTorch-compatible Python library with exact results, for Homebrew's Python"
   homepage "https://riptidecompute.com"
-  version "0.4.1"
+  version "0.4.3"
   license :cannot_represent # free to use, no redistribution (see the wheel's LICENSE)
 
   depends_on :macos # Linux: pip install riptorch
@@ -17,14 +17,14 @@ class Riptorch < Formula
   # files.pythonhosted.org/packages/<python tag>/<letter>/<name>/<file> is PyPI's stable URL for an uploaded file.
   on_macos do
     on_arm do
-      url "https://files.pythonhosted.org/packages/py3/r/riptorch/riptorch-0.4.1-py3-none-macosx_14_0_arm64.whl",
+      url "https://files.pythonhosted.org/packages/py3/r/riptorch/riptorch-0.4.3-py3-none-macosx_14_0_arm64.whl",
           using: :nounzip
-      sha256 "a2b2ccc64fba4c7c9ed3e9ff8391235aec2f6851169e59750176d916784d18ee"
+      sha256 "fa4422513d070dbfe637064eba18f918c0e7dc286ab0eb1965a0f80feae6fdfa"
     end
     on_intel do
-      url "https://files.pythonhosted.org/packages/py3/r/riptorch/riptorch-0.4.1-py3-none-macosx_11_0_x86_64.whl",
+      url "https://files.pythonhosted.org/packages/py3/r/riptorch/riptorch-0.4.3-py3-none-macosx_11_0_x86_64.whl",
           using: :nounzip
-      sha256 "8105679b8758e3ac68f70d54891cd1ac0eac71b22d526a36f92225ca8b2264bd"
+      sha256 "5baa6f620676eaa70da89cf87de94cafc80aae6791ef09294a0183b6dc701577"
     end
   end
 
